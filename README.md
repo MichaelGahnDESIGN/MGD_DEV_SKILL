@@ -120,7 +120,7 @@ weiteren Lauf im selben Projekt wird nicht erneut gefragt.
 
 Für neue Webseiten und Oberflächen arbeitet der DEV-Skill mit [Hallmark](https://github.com/nutlope/hallmark) zusammen. Bestehende Themes, Markenrichtlinien und eine gesperrte `design.md` haben Vorrang; ein Audit oder Redesign erfolgt nur bei ausdrücklichem Auftrag.
 
-Bei der Erstinstallation richtet der Skill außerdem [ECC Core](https://github.com/affaan-m/ECC) und [Superpowers](https://github.com/obra/superpowers) über ihre offiziellen Quellen ein. Der lokale Skill-Update-Ablauf gleicht alle drei Komponenten ab; vorhandene Nutzeranpassungen bleiben erhalten.
+Bei einer beauftragten Erstinstallation richtet der Skill außerdem [ECC Core](https://github.com/affaan-m/ECC) und [Superpowers](https://github.com/obra/superpowers) passend zum tatsächlich verwendeten Agenten ein. Vorhandene Installationen, Scope und Manager zuerst prüfen. Updates verwenden denselben Manager; Nutzeranpassungen und Projekt-Pins bleiben erhalten.
 
 ## Optionale Lernreferenz: Build your own X
 
@@ -437,6 +437,14 @@ verantwortlich. Besonders bei Kundendaten, Zahlungsdaten, medizinischen Daten,
 rechtlich relevanten Logs oder Produktivdatenbanken sollten zusätzliche
 Schutzmaßnahmen und menschliche Freigaben Pflicht sein.
 
+## 🔄 Skills und ECC aktuell halten
+
+`/skill-update` aus [MGD Todo](https://github.com/MichaelGahnDESIGN/MGD_Todo_SKILL) prüft globale Skill-Ordner und ausdrücklich ausgewählte Projekte. Er erkennt identische oder abweichende Kopien und schützt lokale Anpassungen sowie festgelegte Projektversionen. Unveränderte registrierte Kopien lassen sich mit Sicherung aktualisieren. Git-Checkouts und native Plugins wie ECC bleiben bei ihrem eigenen Updateverfahren.
+
+ECC Core ergänzt Planung, Tests, Fehlersuche und Security-Review. Vor Einrichtung und Updates Agent, Scope und vorhandenen Manager prüfen; keine native Plugin-Installation mit einer vollständigen manuellen Kopie überlagern. Laufende Sitzungen können alte Anweisungen behalten. Ein normaler Webchat ohne lokalen Zugriff kann Deinen Rechner nicht durchsuchen.
+
+[Anleitung, Konfiguration, Dublettenprüfung und ECC-Updates](https://github.com/MichaelGahnDESIGN/MGD_Todo_SKILL/blob/main/docs/skill-update.md)
+
 <!-- MGD-RELATED:START -->
 ## Skill-Empfehlungen
 
@@ -476,7 +484,7 @@ Passt gut dazu:
 
 </details>
 
-Mit `/skill-update` (im Todo-Skill) holst du alle lokal installierten MGD-Skills auf den neuesten Stand.
+Mit `/skill-update` (im Todo-Skill) prüfst du globale und projektbezogene Installationen und aktualisierst unveränderte registrierte Kopien mit Sicherung. Git-Checkouts und Plugins behalten ihren eigenen Updateweg.
 <!-- MGD-RELATED:END -->
 
 ## Lizenz

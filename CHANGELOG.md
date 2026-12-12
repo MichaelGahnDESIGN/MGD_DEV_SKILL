@@ -4,6 +4,10 @@ Alle wichtigen Änderungen an diesem Repository werden hier dokumentiert.
 
 ## Unreleased
 
+- ECC Core für Planung, Tests, Fehlersuche und Security-Review ausdrücklich in den Skill-Ablauf eingebunden. Agent, Scope und vorhandenen Installationsweg berücksichtigen; keine doppelte native/manuelle Vollinstallation.
+- Gemeinsamen Skill-Updater für globale und projektbezogene Installationen dokumentiert. Lokale Anpassungen, Projekt-Pins und bestehende Manager erhalten; Dubletten nach Herkunft und Scope prüfen. Keine Produktversion oder Registry-Pins geändert.
+
+
 ### Neu
 
 - „Build your own X“ als optionale Lern- und Architekturquelle im DEV-Skill ergänzt. Gezielter Abruf nur bei passenden Grundlagenfragen oder ausdrücklich gewünschter Eigenentwicklung; keine Pflichtinstallation oder zusätzliche Recherche bei Routineaufgaben.

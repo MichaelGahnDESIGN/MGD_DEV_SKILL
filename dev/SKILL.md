@@ -582,7 +582,15 @@ kein zusätzlicher Recherchelauf bei Routineaufgaben.
 
 **Kurzbefehl:** `/mgd-design-check <Pfad oder URL>` (Skill `mgd-design-check`, Quelle [mgd-design-check/SKILL.md](../mgd-design-check/SKILL.md)) macht Hallmark-Prüfbericht und Browser-Linter in einem Schritt; `neu <Beschreibung>` baut eine neue Seite, `polish <Pfad>` behebt nur KI-Merkmale. Nach UI-Änderungen in `/dev` und `/fast-dev` kann er als Prüfung laufen. Fehlt `puppeteer-core`, installiert der Skill es selbst global (`npm i -g puppeteer-core`).
 
-**Installation und Update:** Bei der Erstinstallation dieses Skills und bei einem lokalen Skill-Update Hallmark aus der offiziellen Quelle `npx skills add nutlope/hallmark -g` installieren beziehungsweise aktualisieren. Zusätzlich ECC als Core-Profil über `npx ecc-universal@2.2.3 install --guided --harness codex --profile core --yes` einrichten oder über `codex plugin marketplace upgrade ecc` aktualisieren; Superpowers über den offiziellen Codex-Plugin-Marktplatz installieren beziehungsweise aktualisieren. Nur offizielle Quellen verwenden. Bereits vorhandene Nutzeranpassungen nicht überschreiben; die notwendige Plugin-Vertrauensentscheidung verbleibt beim Agenten.
+**Installation und Update:** Bei einer beauftragten Einrichtung beziehungsweise Aktualisierung zuerst Agent, Scope und vorhandenen Installationsmanager von Hallmark, ECC Core und Superpowers erfassen. Nur offizielle Quellen verwenden und je Agent/Scope einen Installationsweg beibehalten. Native Plugins nicht mit einer zweiten vollständigen manuellen Installation überlagern. Veraltete, früher hart eingetragene npm-Versionen nicht ungeprüft erneut installieren. Nutzeranpassungen und Plugin-Vertrauen erhalten.
+
+## ECC Core und Skill-Updates
+
+[ECC](https://github.com/affaan-m/ECC) als ergänzenden Werkzeugkasten für aufgabenbezogene Planung, Tests, systematische Fehlersuche, Security-Review und überprüfbare Ergebnisse einsetzen. Nur passende Komponenten laden; der DEV-Ablauf, Projektregeln und aktuelle Herstellerdokumentation behalten Vorrang. ECC ist nicht bei jedem Routineauftrag erneut zu installieren.
+
+Bei autorisierter Erstinstallation einen fehlenden ECC-Core-Begleiter über den offiziellen, zum tatsächlich verwendeten Agenten passenden Installationsweg einrichten. Bei Updates globale und projektbezogene Installationen mit `/skill-update` aus MGD Todo erfassen. Native Plugins über ihren Manager aktualisieren; Git-Checkouts nur nach Herkunfts-, Status- und Rückfallprüfung per Fast-Forward. Projekt-Pins und lokale Anpassungen erhalten. Doppelte Namen nach Quelle, Inhalt und Scope prüfen; Symlinks zur selben Installation nicht als veraltete Kopien behandeln.
+
+[Gemeinsamer Updateablauf, ECC-Manager und Dublettenprüfung](https://github.com/MichaelGahnDESIGN/MGD_Todo_SKILL/blob/main/docs/skill-update.md). Ein Update gilt erst nach geprüftem Zielstand als erfolgt; geladene Skilltexte in laufenden Sitzungen können eine neue Sitzung beziehungsweise einen dokumentierten Reload erfordern.
 
 **Sicherheit:** Hallmark-Fotos stammen von Wikimedia Commons und werden auf der Seite gecreditet; sie enthalten keine Zugangsdaten. Screenshots und Vorschau-Dateien von Hallmark bleiben lokal, wenn sie Kundendaten zeigen (Lokal-only-Regel gilt).
 
