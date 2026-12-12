@@ -122,6 +122,26 @@ Für neue Webseiten und Oberflächen arbeitet der DEV-Skill mit [Hallmark](https
 
 Bei der Erstinstallation richtet der Skill außerdem [ECC Core](https://github.com/affaan-m/ECC) und [Superpowers](https://github.com/obra/superpowers) über ihre offiziellen Quellen ein. Der lokale Skill-Update-Ablauf gleicht alle drei Komponenten ab; vorhandene Nutzeranpassungen bleiben erhalten.
 
+## Optionale Lernreferenz: Build your own X
+
+[Build your own X](https://github.com/codecrafters-io/build-your-own-x) sammelt
+Schritt-für-Schritt-Anleitungen zu technischen Grundlagen, beispielsweise
+Datenbanken, Editoren, Webservern und Coding-Agenten.
+
+Der DEV-Skill zieht passende Quellen nur bei grundlegenden Architekturfragen,
+Verständnisproblemen oder ausdrücklich gewünschten Eigenentwicklungen heran.
+Bei normalen WordPress-, Plugin- oder Shop-Anpassungen entsteht daraus kein
+zusätzlicher Recherchelauf. Die Sammlung wird nicht automatisch installiert.
+
+Vor einer Übernahme prüft der Agent die Originalquelle auf Aktualität, Lizenz,
+Sicherheit und Eignung. Projektkonventionen, offizielle Dokumentation und geeignete
+etablierte Komponenten haben Vorrang; Lernbeispiele werden nicht ungeprüft als
+Produktionscode übernommen. Verwendete Quellen und ihr Einfluss auf eine
+Entscheidung werden im vorhandenen Playbook oder Architekturentscheid festgehalten.
+
+- [Regel im DEV-Skill](dev/SKILL.md#build-your-own-x-als-optionale-referenz)
+- [Auswahl- und Prüfregeln](dev/references/BUILD-YOUR-OWN-X.md)
+
 ## Grundprinzipien
 
 Der Skill folgt ein paar einfachen Prinzipien:

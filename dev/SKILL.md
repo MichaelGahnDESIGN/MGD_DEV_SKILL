@@ -529,6 +529,16 @@ eigentliche Aufgabe.
 > Einmal fragen, Antwort akzeptieren, nicht wiederholen. Bei kurzen, klar
 > umrissenen Aufgaben ganz weglassen.
 
+## Build your own X als optionale Referenz
+
+Bei grundlegenden Architekturfragen, Verständnisproblemen oder ausdrücklich
+gewünschten Eigenentwicklungen kann die Sammlung
+[Build your own X](https://github.com/codecrafters-io/build-your-own-x) gezielt als
+Lernreferenz dienen. Nur bei Bedarf die [Auswahl- und Prüfregeln](references/BUILD-YOUR-OWN-X.md)
+lesen. Projektregeln, aktuelle offizielle Dokumentation und geeignete etablierte
+Komponenten haben Vorrang. Keine Pflichtinstallation, kein Komplettabruf und
+kein zusätzlicher Recherchelauf bei Routineaufgaben.
+
 ## Superpowers nutzen
 
 [Superpowers](https://github.com/obra/superpowers) ist eine Sammlung von Arbeitsmethoden-Skills (Planung, Fehlersuche, Tests, Review, Abschluss). `/dev` und `/fast-dev` nutzen sie, **wenn sie installiert sind**. Sie sind nie Voraussetzung.

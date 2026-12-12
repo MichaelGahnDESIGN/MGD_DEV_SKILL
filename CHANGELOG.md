@@ -4,6 +4,12 @@ Alle wichtigen Änderungen an diesem Repository werden hier dokumentiert.
 
 ## Unreleased
 
+### Neu
+
+- „Build your own X“ als optionale Lern- und Architekturquelle im DEV-Skill ergänzt. Gezielter Abruf nur bei passenden Grundlagenfragen oder ausdrücklich gewünschter Eigenentwicklung; keine Pflichtinstallation oder zusätzliche Recherche bei Routineaufgaben.
+- Auswahl- und Prüfregeln für Aktualität, Originalquellen, Lizenz, Sicherheit, Produktionseignung und die Dokumentation verwendeter Quellen ergänzt.
+
+
 ## 1.5.0 - 2026-11-11
 
 ### Neu
